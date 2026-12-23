@@ -1,0 +1,16 @@
+ai-research-agent/
+│
+├── app.py
+│
+├── research_agent.py
+│
+├── tools.py
+│
+├── requirements.txt
+│
+├── .gitignore
+│
+├── README.md
+│
+└── .streamlit/
+    └── secrets.toml.example
